@@ -105,5 +105,3 @@ shopvibe/
 
 The application uses Tailwind CSS for styling. Configuration can be found in `tailwind.config.js`. Redux store configuration is in `src/redux/store.js`.
 
-
-Made with ❤️ by Ahsan Kesrani
